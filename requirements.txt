@@ -1,0 +1,7 @@
+langgraph
+langchain-openai
+pydantic
+docker
+python-dotenv
+typer
+rich
